@@ -1,0 +1,26 @@
+﻿using NUnit.Framework;
+using DotnetTdd.Katas;
+
+namespace DotnetTdd.Katas.Tests;
+
+[TestFixture]
+public class FizzBuzzTests
+{
+    [TestCase(1, "1")]
+    [TestCase(2, "2")]
+    [TestCase(3, "Fizz")]
+    [TestCase(4, "4")]
+    [TestCase(5, "Buzz")]
+    [TestCase(6, "Fizz")]
+    [TestCase(10, "Buzz")]
+    [TestCase(15, "FizzBuzz")]
+    [TestCase(30, "FizzBuzz")]
+    public void Get_ReturnsExpectedResult(int input, string expected)
+    {
+        // Act
+        var result = FizzBuzz.Get(input);
+
+        // Assert
+        Assert.That(result, Is.EqualTo(expected));
+    }
+}

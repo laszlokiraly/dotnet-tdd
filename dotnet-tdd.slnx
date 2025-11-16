@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DotnetTdd.Katas/DotnetTdd.Katas.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DotnetTdd.Katas.Tests/DotnetTdd.Katas.Tests.csproj" />
+  </Folder>
+</Solution>
